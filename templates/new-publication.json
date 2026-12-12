@@ -1,0 +1,10 @@
+{
+  "year": 2026,
+  "title": "Exact published article title",
+  "authors": "Author names as published",
+  "journal": "Journal name",
+  "status": "Published",
+  "url": "https://doi.org/REPLACE_WITH_DOI",
+  "featured": false,
+  "homepage": false
+}
