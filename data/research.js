@@ -4,11 +4,14 @@ window.PAUL_SITE_DATA.research = [
     "slug": "robotic-yield-phenotyping",
     "title": "Field-wise robotic autonomous image collection",
     "kicker": "Robotics + Automation",
-    "summary": "The integration of the Farm-NG robotic platform and RGB imaging systems automates field-scale data collection to transform manual crop evaluations into high-throughput digital pipelines.",
-    "details": "Ground robots autonomously navigate blueberry rows to capture uniform, bush-level imagery at fixed distances. The setup ensures consistent data quality across variable field variable field conditions and diverse canopy structures.",
+    "summary": "Use the Farm-NG robotic platform and RGB imaging to collect images across blueberry breeding trials.",
+    "details": "Ground robots navigate blueberry rows to capture bush-level imagery at fixed distances, supporting more consistent data collection across field conditions and canopy structures.",
     "image": "assets/images/farmng-field.webp",
     "alt": "Field robotic platform operating between blueberry rows",
-    "tags": ["Robotics", "Automation"],
+    "tags": [
+      "Robotics",
+      "Automation"
+    ],
     "featured": true,
     "icon": "robot"
   },
@@ -16,11 +19,15 @@ window.PAUL_SITE_DATA.research = [
     "slug": "blueberry-health-phenotyping",
     "title": "Computer vision for yield and plant health phenotyping",
     "kicker": "Detection + Segmentation + Phenotyping",
-    "summary": "Advanced object detection and canopy segmentation models process field imagery to accurately estimate berry yield, track fruit maturity, and evaluate plant health.",
-    "details": "Deep learning models locate and count individual berries to count berries, estimate berry yield and quantify fruit maturity. Instance segmentation isolate target plant, extract image-derived phenotypes and account for fruit occlusion. Automating symptom extraction complement subjective visual scoring, delivering rapid, repeatable health phenotyping across thousands of breeding lines simultaneously.",
+    "summary": "Use object detection and canopy segmentation to estimate berry yield, track fruit maturity and assess plant health from field images.",
+    "details": "Object detection locates and counts individual berries, while instance segmentation isolates target plants and helps extract image-derived phenotypes. Automated symptom measurements complement visual scoring across breeding lines.",
     "image": "assets/images/canopy-computer-vision.webp",
     "alt": "Computer vision and canopy segmentation workflow on a blueberry plant",
-    "tags": ["Yield", "Plant health", "Computer vision"],
+    "tags": [
+      "Yield",
+      "Plant health",
+      "Computer vision"
+    ],
     "featured": true,
     "icon": "vision"
   },
@@ -32,7 +39,11 @@ window.PAUL_SITE_DATA.research = [
     "details": "This breeding objective connects fruit exposure, cluster architecture, ripening concentration, fruit size, firmness, and postharvest quality with robotic harvest performance. The long-term goal is to develop cultivars that are productive, high quality, and physically compatible with automated harvesting systems.",
     "image": "assets/images/blueberry-cluster.webp",
     "alt": "Blueberry cluster showing multiple maturity stages",
-    "tags": ["Robotic harvest", "Selection", "Cultivar development"],
+    "tags": [
+      "Robotic harvest",
+      "Selection",
+      "Cultivar development"
+    ],
     "featured": true,
     "icon": "harvest"
   },
@@ -44,9 +55,24 @@ window.PAUL_SITE_DATA.research = [
     "details": "The broader goal is to combine complementary sources of information rather than rely on one data domain. Multi-domain prediction can improve selection, help prioritize genotypes, and make better use of expensive field-testing resources.",
     "image": "assets/images/conference-presentation.webp",
     "alt": "Paul Adunola presenting multi-domain blueberry yield prediction research",
-    "tags": ["Genomics", "Phenomics", "Environmics", "Yield prediction"],
+    "tags": [
+      "Genomics",
+      "Phenomics",
+      "Environmics",
+      "Yield prediction"
+    ],
     "featured": true,
-    "icon": "data"
+    "icon": "data",
+    "links": [
+      {
+        "label": "Computer vision and multivariate genomic selection (2026)",
+        "url": "https://doi.org/10.1002/ppj2.70119"
+      },
+      {
+        "label": "Analysis code and data",
+        "url": "https://github.com/pauladunola/multi-trait-blueberry-yield-prediction"
+      }
+    ]
   },
   {
     "slug": "target-environment-gxe",
@@ -56,9 +82,20 @@ window.PAUL_SITE_DATA.research = [
     "details": "This research combines historical weather, environmental covariates, multi-environment trial data, and predictive models to understand adaptation. It supports decisions about where to test, where to place cultivars, and how to define production systems for new environments.",
     "image": "assets/images/drone-field.webp",
     "alt": "Drone imaging over an agricultural field",
-    "tags": ["GxE", "Environmics", "Target environments", "Yield prediction"],
+    "tags": [
+      "GxE",
+      "Environmics",
+      "Target environments",
+      "Yield prediction"
+    ],
     "featured": false,
-    "icon": "globe"
+    "icon": "globe",
+    "links": [
+      {
+        "label": "Environmental variables and G×E in blueberry",
+        "url": "https://doi.org/10.1007/s10681-024-03364-9"
+      }
+    ]
   },
   {
     "slug": "global-genotype-recommendation",
@@ -68,7 +105,11 @@ window.PAUL_SITE_DATA.research = [
     "details": "The long-term objective is a practical recommendation platform that helps breeders evaluate genotype fit for a target location and management system while communicating expected performance, production windows, and major risks.",
     "image": "assets/images/data-analysis-office.webp",
     "alt": "Paul Adunola conducting statistical and predictive analysis at a workstation",
-    "tags": ["Decision support", "Cultivar placement", "Risk factors"],
+    "tags": [
+      "Decision support",
+      "Cultivar placement",
+      "Risk factors"
+    ],
     "featured": false,
     "icon": "decision"
   },
@@ -125,5 +166,4 @@ window.PAUL_SITE_DATA.research = [
     "featured": false,
     "icon": "vision"
   }
-]
-  ;
+];
